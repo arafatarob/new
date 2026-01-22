@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form design</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+
+
+    <div class="myDiv">
+        <input type="email" required>
+        <span>enter your email</span>
+    </div>
+
+
+    <div class="first-part">
+        <div class="step-bar1">one</div>
+        <div class="step-bar2">two</div>
+        <div class="step-bar3">three</div>
+    </div>
+    <div class="second-part" style="display: none;">
+        <div class="step-bar4">four</div>
+        <div class="step-bar5">five</div>
+        <div class="step-bar6">six</div>
+    </div>
+
+
+    <script>
+        document.querySelector(".step-bar2").addEventListener("click", function()
+        {
+            document.querySelector(".second-part").style.display = "block";
+            document.querySelector(".first-part").style.display = "none";
+        }
+    )
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+:root{
+    --background-color: purple;
+}
+
+
+body{
+    background-color: mediumorchid;
+}
+
+.myDiv{
+    width: 400px;
+    height: 300px;
+    position: relative;
+    background-color: var(--background-color);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.myDiv input{
+    width: 200px;
+    height: 35px;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 2px solid mediumorchid;
+    background-color: transparent;
+    outline: none;
+} 
+
+.myDiv span{
+    position: absolute;
+    left: 31%;
+    top: 50%;
+    transform: translate(-15%, -50%);
+    text-transform: capitalize;
+    transition: .8s;
+    font-size: 20px;
+    font-weight: 700;
+    color: mediumorchid;
+    z-index: 5;
+}
+
+.myDiv input:valid ~ span,
+.myDiv input:focus ~ span{
+    top: 42%;
+    color: #fff;
+}
+
+.myDiv input:valid,
+.myDiv input:focus{
+    color:#fff;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-bottom: 2px solid #fff;
+}
